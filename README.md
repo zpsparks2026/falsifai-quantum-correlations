@@ -11,7 +11,7 @@ Research on quantum correlations and nonlocal games developed through [falsIF.ai
 
 Each study will have its own manuscript, proof materials, source references, and reproducibility instructions once approved for public release. Archival citations and relevant open-problem catalogue links will accompany the released research.
 
-No manuscript, proof, or computational result has been released in this repository yet.
+- [Fixed equality-box threshold](harmonic-mean-bounds/fixed-box-threshold/README.md): exact scoped analytic proof and reproducibility checks, December 10, 2026. Independent verification and full formal certification pending.
 
 ## Research attribution
 

@@ -1,0 +1,35 @@
+{
+  "symbolicPolynomialIdentities": 5,
+  "negativeControls": 6,
+  "settingPairs": 819,
+  "probabilityEntries": 3276,
+  "hiddenStateChecks": 13923,
+  "endpoints": [
+    {
+      "n": "13",
+      "G_over_17": "0/17",
+      "prior_S44": "15/17"
+    },
+    {
+      "n": "14",
+      "G_over_17": "-182/17",
+      "prior_S44": "16/17"
+    },
+    {
+      "n": "15",
+      "G_over_17": "-390/17",
+      "prior_S44": "17/17"
+    },
+    {
+      "n": "16",
+      "G_over_17": "-624/17",
+      "prior_S44": "18/17"
+    },
+    {
+      "n": "17",
+      "G_over_17": "-884/17",
+      "prior_S44": "19/17"
+    }
+  ],
+  "scope": "Exact finite witness and polynomial identity checks; universal Hilbert-space argument is in the manuscript, not executed by this script."
+}

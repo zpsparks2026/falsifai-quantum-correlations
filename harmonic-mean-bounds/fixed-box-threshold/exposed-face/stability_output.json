@@ -1,0 +1,12 @@
+{
+  "scalar_points": 8274,
+  "scalar_inequalities": 33096,
+  "commuting_tensor_models": 48,
+  "noncommuting_same_party_models": 48,
+  "core_operator_checks": 144,
+  "context_tv_checks": 4776,
+  "negative_controls": 3,
+  "n13_K1_outward": "455089931019/250000000",
+  "n13_K2_exact": "741243633/2662",
+  "scope": "Author-side exact rational tests. Tensor cases include genuine noncommuting effects within parties; universal proof is analytical, not certified by tests."
+}

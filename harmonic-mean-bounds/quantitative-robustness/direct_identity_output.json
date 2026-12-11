@@ -1,0 +1,7 @@
+{
+  "models": 32,
+  "identities": 96,
+  "inequalities": 96,
+  "coefficient_identities": 2,
+  "negative_controls": 64
+}

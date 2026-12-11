@@ -1,0 +1,41 @@
+{
+  "checks": 142081,
+  "tables": 1677,
+  "balanced": 851,
+  "uniform": 900,
+  "parameter_checks": 17942,
+  "negative_controls": 21,
+  "hardy_table": [
+    [
+      [
+        1,
+        1,
+        1,
+        9
+      ],
+      [
+        0,
+        2,
+        8,
+        2
+      ]
+    ],
+    [
+      [
+        0,
+        8,
+        2,
+        2
+      ],
+      [
+        4,
+        4,
+        4,
+        0
+      ]
+    ]
+  ],
+  "hardy_denominator": 12,
+  "seed": 20261211,
+  "arithmetic": "exact BigInt; author-side only"
+}

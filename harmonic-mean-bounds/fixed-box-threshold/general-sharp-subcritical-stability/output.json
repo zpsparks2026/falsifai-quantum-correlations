@@ -1,0 +1,14 @@
+{
+  "checks": 246562,
+  "scalar_checks": 170505,
+  "bernstein_checks": 16768,
+  "combinatorial_checks": 21814,
+  "physical_models": 281,
+  "packing_psd_matrices": 9072,
+  "switch_psd_matrices": 10417,
+  "context_checks": 10537,
+  "uniform_tables": 281,
+  "parameter_checks": 6384,
+  "rejected_controls": 3,
+  "cap_counter_gap": "-32319/210625"
+}

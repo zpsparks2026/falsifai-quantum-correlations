@@ -1,0 +1,14 @@
+{
+  "checks": 223799,
+  "cases": 732,
+  "exact_synchronous_cases": 60,
+  "diagonal_mean_cases": 222,
+  "nonzero_cross_term_cases": 23,
+  "negative_controls": 2,
+  "seed": 20261211,
+  "n_range": [
+    3,
+    8
+  ],
+  "arithmetic": "BigInt, rational constants; author-side only"
+}

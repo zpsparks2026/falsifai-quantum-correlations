@@ -1,0 +1,4 @@
+n 4 N 49 D 36 L 1620000 eps 1/2500 delta 1/250 word constraints 2401 unique words 865 Tscale 1000000 min dominance margin 1619923050356758020 normalized H -25/11276 approx -0.0022170982617949627
+redundant projection moment mutation rejected
+n 9 N 244 D 576 L 5184000000 eps 1/125000 delta 1/1000 word constraints 59536 unique words 27460 Tscale 1000000 min dominance margin 5180591771113149643680 normalized H -46755/9504308 approx -0.004919348152437821
+redundant projection moment mutation rejected

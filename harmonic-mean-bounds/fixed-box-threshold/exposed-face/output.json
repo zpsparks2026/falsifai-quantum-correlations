@@ -1,0 +1,10 @@
+{
+  "scalar_exact_grid": 31388,
+  "scalar_zero_cases": 514,
+  "deterministic_count_cases": 135736,
+  "subcritical_count_cases": 135736,
+  "barycentric_context_checks": 11435,
+  "negative_scope_controls": 3,
+  "critical_13_probability_checks": 676,
+  "scope": "Exact author-side scalar grid, deterministic classifications, constructive tables and scope controls. Universal operator proof is in manuscript; no native/kernel/independent human verification."
+}

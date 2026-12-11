@@ -1,0 +1,11 @@
+{
+  "n_range": [
+    3,
+    24
+  ],
+  "simplex_models": 44,
+  "checks": 11440,
+  "pairs": 9218,
+  "rejected_corrupted_witnesses": 44,
+  "arithmetic": "exact JS BigInt"
+}

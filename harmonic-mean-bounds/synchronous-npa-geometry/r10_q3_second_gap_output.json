@@ -1,0 +1,28 @@
+[
+  {
+    "n": 4,
+    "alpha": "17/12",
+    "gram_size": 53,
+    "rank": 16,
+    "bipartite_size": 217,
+    "checks": 60724,
+    "scalar_sum_checks": 485,
+    "bareiss_divisions": 13051,
+    "bipartite_checks": 47089,
+    "negative_controls": 1,
+    "common_denominator": "44789760000"
+  },
+  {
+    "n": 5,
+    "alpha": "31/24",
+    "gram_size": 106,
+    "rank": 45,
+    "bipartite_size": 436,
+    "checks": 312772,
+    "scalar_sum_checks": 1706,
+    "bareiss_divisions": 120794,
+    "bipartite_checks": 190096,
+    "negative_controls": 1,
+    "common_denominator": "2071078502400000000"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "stats": {
+    "count_triples": 58900,
+    "integer_inequalities": 3015928,
+    "matched_weight_cases": 2574,
+    "exact_endpoint_checks": 7722,
+    "exact_facet_checks": 1178,
+    "negative_controls": 930,
+    "family_threshold_cases": 192
+  },
+  "selected": [
+    {
+      "family": "optimized",
+      "n": 9,
+      "white": "160/21069",
+      "tv": "8/5047",
+      "white_k": 1,
+      "tv_k": 1
+    },
+    {
+      "family": "optimized",
+      "n": 10,
+      "white": "108/9025",
+      "tv": "27/10604",
+      "white_k": 1,
+      "tv_k": 1
+    },
+    {
+      "family": "fixed",
+      "n": 14,
+      "white": "4/1347",
+      "tv": "1/1530",
+      "white_k": 1,
+      "tv_k": 1
+    }
+  ]
+}

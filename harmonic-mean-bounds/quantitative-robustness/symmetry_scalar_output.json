@@ -1,0 +1,8 @@
+{
+  "scalar_points": 12500,
+  "outer_points": 10680,
+  "common_points": 1820,
+  "assertions": 64755,
+  "tv_slack_checks": 750,
+  "negative_controls": 2
+}

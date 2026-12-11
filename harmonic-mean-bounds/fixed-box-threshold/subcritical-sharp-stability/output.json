@@ -1,0 +1,10 @@
+{
+  "deterministic": 21840,
+  "non_signaling": 1200,
+  "local_mixtures": 400,
+  "quantum": 240,
+  "context_checks": 1027461,
+  "parameter_checks": 157488,
+  "sharp_witnesses": 174,
+  "negative_controls": 5
+}

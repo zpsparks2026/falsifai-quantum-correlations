@@ -1,0 +1,11 @@
+{
+  "checks": 2136536,
+  "deterministic_tables": 21840,
+  "quantum_tensor_tables": 1213,
+  "uniform_tables": 1076,
+  "zero_face_tables": 572,
+  "weighted_checks": 55608,
+  "parameter_checks": 23460,
+  "rejected_controls": 3,
+  "coefficient_two_gap": "-316/27075"
+}

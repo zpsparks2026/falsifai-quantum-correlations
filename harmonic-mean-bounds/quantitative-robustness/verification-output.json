@@ -1,0 +1,116 @@
+{
+  "method": "exact directed rational interval bounds for frozen analytic argument; independent review computation, not native certification",
+  "rows": [
+    {
+      "n": 14,
+      "kind": "white",
+      "tBracket": [
+        "7733/100000",
+        "1547/20000"
+      ],
+      "rootBracket": [
+        "301/200000",
+        "753/500000"
+      ],
+      "q0StrictPowerLower": 28,
+      "WStrictPowerLower": 342,
+      "robustnessIncrementPower": 343,
+      "cLower": "192556/3424599",
+      "qLower": "3236786846293964809809249/30923076541256316675353803707308876000000000000000000",
+      "rootPolynomial": [
+        "-3289/32368",
+        "95/578",
+        "-1/4046"
+      ]
+    },
+    {
+      "n": 14,
+      "kind": "TV",
+      "tBracket": [
+        "1539/20000",
+        "7697/100000"
+      ],
+      "rootBracket": [
+        "7/20000",
+        "351/1000000"
+      ],
+      "q0StrictPowerLower": 29,
+      "WStrictPowerLower": 343,
+      "robustnessIncrementPower": 344,
+      "cLower": "169148/2998467",
+      "qLower": "81089290702820121327/1065808773186518627752553500564832000000000000000",
+      "rootPolynomial": [
+        "-13/14",
+        "12/17",
+        "-1/4046"
+      ]
+    },
+    {
+      "n": 9,
+      "kind": "white",
+      "tBracket": [
+        "117/1000",
+        "119/1000"
+      ],
+      "rootBracket": [
+        "1823/500000",
+        "3647/1000000"
+      ],
+      "q0StrictPowerLower": 17,
+      "WStrictPowerLower": 202,
+      "robustnessIncrementPower": 203,
+      "cLower": "848/41769",
+      "qLower": "307728759/7375626906348500000000000",
+      "rootPolynomial": [
+        "-1057699/8317456",
+        "395825/2079364",
+        "-360/519841"
+      ]
+    },
+    {
+      "n": 9,
+      "kind": "TV",
+      "tBracket": [
+        "117/1000",
+        "119/1000"
+      ],
+      "rootBracket": [
+        "207/250000",
+        "829/1000000"
+      ],
+      "q0StrictPowerLower": 17,
+      "WStrictPowerLower": 202,
+      "robustnessIncrementPower": 203,
+      "cLower": "848/41769",
+      "qLower": "307728759/7375626906348500000000000",
+      "rootPolynomial": [
+        "-8/9",
+        "5431/6489",
+        "-360/519841"
+      ]
+    },
+    {
+      "n": 10,
+      "kind": "TV",
+      "tBracket": [
+        "561/5000",
+        "281/2500"
+      ],
+      "rootBracket": [
+        "283/200000",
+        "177/125000"
+      ],
+      "q0StrictPowerLower": 26,
+      "WStrictPowerLower": 307,
+      "robustnessIncrementPower": 308,
+      "cLower": "98/1891",
+      "qLower": "71173756447563/995577182922158293059496840000000000000",
+      "rootPolynomial": [
+        "-9/10",
+        "991/1205",
+        "-135/116162"
+      ]
+    }
+  ],
+  "negativeControls": "A much larger decimal increment is not justified by the conservative bound. This is a bound-check negative control, not a quantum counterexample."
+}

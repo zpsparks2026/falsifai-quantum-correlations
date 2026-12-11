@@ -1,0 +1,8 @@
+{
+  "checks": 171987,
+  "enumerated_couplings": 5449,
+  "extremal_attainment_checks": 25760,
+  "polynomial_and_flip_cases": 25047,
+  "opposite_flip_cases": 25047,
+  "rejected_controls": 3
+}

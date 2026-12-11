@@ -1,0 +1,76 @@
+{
+  "rows": [
+    {
+      "n": 14,
+      "metric": "white",
+      "method": "aggregate",
+      "cutoff": "143/500",
+      "delta": "1/50000000000000",
+      "improvement": "20",
+      "strict_margin_ratio_approx": 0.9195601498897236,
+      "mass_ratio_approx": 3.1233043665512272e-12,
+      "limit_approx": 2.174952883984638e-14,
+      "double_step_rejected": true,
+      "root_lo": "6941325372041616263/4611686018427387904000",
+      "root_hi": "13882650744083232527/9223372036854775808000"
+    },
+    {
+      "n": 14,
+      "metric": "TV",
+      "method": "aggregate",
+      "cutoff": "57/200",
+      "delta": "1/250000000000000",
+      "improvement": "40",
+      "strict_margin_ratio_approx": 0.8641217328255217,
+      "mass_ratio_approx": 2.1621303996748106e-12,
+      "limit_approx": 4.6289774322892264e-15,
+      "double_step_rejected": true,
+      "root_lo": "807740217824648937/2305843009213693952000",
+      "root_hi": "3230960871298595749/9223372036854775808000"
+    },
+    {
+      "n": 9,
+      "metric": "white",
+      "method": "direct",
+      "cutoff": "203/500",
+      "delta": "3/50000000",
+      "improvement": "60",
+      "strict_margin_ratio_approx": 0.9270267848312329,
+      "mass_ratio_approx": 4.177230956507785e-06,
+      "limit_approx": 6.47230489795644e-08,
+      "double_step_rejected": true,
+      "root_lo": "420453857863846823/115292150460684697600",
+      "root_hi": "33636308629107745841/9223372036854775808000"
+    },
+    {
+      "n": 9,
+      "metric": "TV",
+      "method": "direct",
+      "cutoff": "101/250",
+      "delta": "1/50000000",
+      "improvement": "200",
+      "strict_margin_ratio_approx": 0.987532926315027,
+      "mass_ratio_approx": 4.63637429000783e-06,
+      "limit_approx": 2.0252489276109383e-08,
+      "double_step_rejected": true,
+      "root_lo": "763838982287737811/922337203685477580800",
+      "root_hi": "7638389822877378111/9223372036854775808000"
+    },
+    {
+      "n": 10,
+      "metric": "TV",
+      "method": "aggregate",
+      "cutoff": "389/1000",
+      "delta": "1/2500000000000",
+      "improvement": "40",
+      "strict_margin_ratio_approx": 0.9498170305955924,
+      "mass_ratio_approx": 1.0372008530090486e-10,
+      "limit_approx": 4.211337416735684e-13,
+      "double_step_rejected": true,
+      "root_lo": "3263517895030429767/2305843009213693952000",
+      "root_hi": "13054071580121719069/9223372036854775808000"
+    }
+  ],
+  "scalar_points": 25215,
+  "negative_controls": 5
+}

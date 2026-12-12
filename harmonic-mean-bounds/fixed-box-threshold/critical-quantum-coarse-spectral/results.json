@@ -1,0 +1,25 @@
+{
+  "bad": {
+    "leaves": 124,
+    "nodes": 242,
+    "depth": 12,
+    "empty": 0
+  },
+  "norm": {
+    "leaves": 171,
+    "nodes": 392,
+    "depth": 12,
+    "empty": 29
+  },
+  "outer": {
+    "leaves": 62,
+    "nodes": 170,
+    "depth": 11,
+    "empty": 27
+  },
+  "checks": 9983,
+  "grid": 2809,
+  "negative_controls": 2,
+  "dimensionDen": 112000,
+  "entropyDen": 2560000
+}

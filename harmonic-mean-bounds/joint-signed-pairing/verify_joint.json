@@ -1,0 +1,205 @@
+{
+  "total_bernstein_checks": 1456,
+  "rows": [
+    {
+      "n": 14,
+      "metric": "white",
+      "root_bracket": [
+        "37629/25000000",
+        "150517/100000000"
+      ],
+      "checks": 258,
+      "negative_control": "unpartitioned F1 r^3 coefficient strictly negative",
+      "cones": [
+        {
+          "cone": "small0",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "40135579091272921/180625000000000000"
+        },
+        {
+          "cone": "small1",
+          "nonzero_monomials": 19,
+          "bernstein_checks": 57,
+          "minimum_strictly_positive_bernstein": "201647928493751/20000000000000000"
+        },
+        {
+          "cone": "large0",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "40135579091272921/180625000000000000"
+        },
+        {
+          "cone": "large1",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "68111919557019/17500000000000000"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "metric": "tv",
+      "root_bracket": [
+        "3503/10000000",
+        "35031/100000000"
+      ],
+      "checks": 254,
+      "negative_control": "unpartitioned F1 r^3 coefficient strictly negative",
+      "cones": [
+        {
+          "cone": "small0",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 59,
+          "minimum_strictly_positive_bernstein": "1604767626321601/7225000000000000"
+        },
+        {
+          "cone": "small1",
+          "nonzero_monomials": 19,
+          "bernstein_checks": 56,
+          "minimum_strictly_positive_bernstein": "775646054942459827/78030000000000000000"
+        },
+        {
+          "cone": "large0",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "1604767626321601/7225000000000000"
+        },
+        {
+          "cone": "large1",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "1310124668757211/361250000000000000"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "metric": "white",
+      "root_bracket": [
+        "72937/20000000",
+        "182343/50000000"
+      ],
+      "checks": 318,
+      "negative_control": "unpartitioned F1 r^3 coefficient strictly negative",
+      "cones": [
+        {
+          "cone": "small0",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "1763370487966712881/207936400000000000000"
+        },
+        {
+          "cone": "small1",
+          "nonzero_monomials": 19,
+          "bernstein_checks": 57,
+          "minimum_strictly_positive_bernstein": "1763370487966712881/207936400000000000000"
+        },
+        {
+          "cone": "middle0",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "1763370487966712881/207936400000000000000"
+        },
+        {
+          "cone": "middle1",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "1763370487966712881/207936400000000000000"
+        },
+        {
+          "cone": "large",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "51783970698694285839/10396820000000000000000"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "metric": "tv",
+      "root_bracket": [
+        "16563/20000000",
+        "647/781250"
+      ],
+      "checks": 313,
+      "negative_control": "unpartitioned F1 r^3 coefficient strictly negative",
+      "cones": [
+        {
+          "cone": "small0",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 58,
+          "minimum_strictly_positive_bernstein": "425028270964937929/51984100000000000000"
+        },
+        {
+          "cone": "small1",
+          "nonzero_monomials": 19,
+          "bernstein_checks": 56,
+          "minimum_strictly_positive_bernstein": "425028270964937929/51984100000000000000"
+        },
+        {
+          "cone": "middle0",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "425028270964937929/51984100000000000000"
+        },
+        {
+          "cone": "middle1",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "425028270964937929/51984100000000000000"
+        },
+        {
+          "cone": "large",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "284816771281779/158642883300781250"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "metric": "tv",
+      "root_bracket": [
+        "35383/25000000",
+        "141533/100000000"
+      ],
+      "checks": 313,
+      "negative_control": "unpartitioned F1 r^3 coefficient strictly negative",
+      "cones": [
+        {
+          "cone": "small0",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 58,
+          "minimum_strictly_positive_bernstein": "210247287596453809/9075156250000000000"
+        },
+        {
+          "cone": "small1",
+          "nonzero_monomials": 19,
+          "bernstein_checks": 56,
+          "minimum_strictly_positive_bernstein": "39868763643562819543/2904050000000000000000"
+        },
+        {
+          "cone": "middle0",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "210247287596453809/9075156250000000000"
+        },
+        {
+          "cone": "middle1",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "210247287596453809/9075156250000000000"
+        },
+        {
+          "cone": "large",
+          "nonzero_monomials": 20,
+          "bernstein_checks": 60,
+          "minimum_strictly_positive_bernstein": "5900912877455632881/363006250000000000000"
+        }
+      ]
+    }
+  ],
+  "root_identities": 5,
+  "negative_controls": 5
+}

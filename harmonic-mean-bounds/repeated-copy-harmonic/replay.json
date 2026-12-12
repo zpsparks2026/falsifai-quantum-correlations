@@ -1,0 +1,6 @@
+{
+  "envelope_assertions": 27001,
+  "random_signed_integer_couplings": 9000,
+  "exact_tensor_split_controls": 100,
+  "seed": 20261211
+}

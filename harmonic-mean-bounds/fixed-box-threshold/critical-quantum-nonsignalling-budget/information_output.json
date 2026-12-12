@@ -1,0 +1,1 @@
+{"checks": 92081, "den": 17000, "information_floor_1e6": 3202861, "intervals": 1475, "negative_control": {"den": 16500, "information_floor_1e6": 3186415, "intervals": 295, "step": 20, "worst_interval_index": 252}, "step": 100, "worst_interval_index": 1261}

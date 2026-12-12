@@ -1,0 +1,7 @@
+{
+  "exact_checks": 74400,
+  "couplings": 12880,
+  "rational_above_root_checks": 10000,
+  "negative_controls": 1,
+  "seed": 20261211
+}

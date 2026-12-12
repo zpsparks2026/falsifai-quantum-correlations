@@ -1,0 +1,33 @@
+{
+  "assertions": 1864869,
+  "supports": 4057,
+  "coordinates": 1081868,
+  "productTables": 69632,
+  "zeroProducts": 11,
+  "negativeControls": 3,
+  "critical": {
+    "n": 13,
+    "localDimension": 15,
+    "commutingDimension": 15,
+    "ordinaryProbabilityMatrixRank": 14,
+    "weightsNumerators": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2
+    ],
+    "denominator": 17,
+    "entropy": "log2(17)-4/17"
+  }
+}

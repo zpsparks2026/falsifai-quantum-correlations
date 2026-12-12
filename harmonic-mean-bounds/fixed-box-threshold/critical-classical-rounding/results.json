@@ -1,0 +1,12 @@
+{
+  "checks": 169492,
+  "triples": 135736,
+  "matching": 11933,
+  "fixtures": 61,
+  "near": 21,
+  "controls": 22,
+  "seed": 2315134904,
+  "denD": "74716",
+  "denH": "492240",
+  "entropyLower": "5311/1632"
+}

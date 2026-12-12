@@ -1,0 +1,9 @@
+{
+  "checks": 8315,
+  "cells": 676,
+  "coreRank": 12,
+  "localDimension": 14,
+  "pureSchmidtRank": 14,
+  "exactTV": "1/2448",
+  "negativeControls": 2
+}

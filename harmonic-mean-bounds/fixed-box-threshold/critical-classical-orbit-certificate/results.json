@@ -1,0 +1,12 @@
+{
+  "checks": 29283,
+  "marked": 1820,
+  "symmetric": 560,
+  "matching": 26333,
+  "controls": 2,
+  "minE": 0,
+  "minU": 0,
+  "minH": 0,
+  "cardinalityDen": 1852,
+  "entropyDen": 1513
+}

@@ -1,0 +1,6 @@
+{
+  "sampled_exact_assertions": 12000,
+  "negative_entrywise_controls": 5,
+  "symbolic_identities": 2,
+  "seed": 20261212
+}

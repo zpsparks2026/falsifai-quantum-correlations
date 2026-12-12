@@ -1,0 +1,9 @@
+{
+  "checks": 47866,
+  "tables": 748,
+  "coefficientChecks": 5984,
+  "identities": 17952,
+  "signedChecks": 23928,
+  "negatives": 2,
+  "seed": 20261211
+}

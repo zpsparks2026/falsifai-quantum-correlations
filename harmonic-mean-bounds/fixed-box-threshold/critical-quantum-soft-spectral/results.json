@@ -1,0 +1,166 @@
+{
+  "checks": 28581,
+  "scalar": {
+    "00-bad-0": {
+      "nodes": 11,
+      "leaves": 6,
+      "depth": 5,
+      "coeffs": 324
+    },
+    "00-bad-1": {
+      "nodes": 11,
+      "leaves": 6,
+      "depth": 5,
+      "coeffs": 324
+    },
+    "00-norm-0": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 252
+    },
+    "00-norm-1": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 252
+    },
+    "00-outer-0": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 49
+    },
+    "00-outer-1": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 49
+    },
+    "01-bad-0": {
+      "nodes": 13,
+      "leaves": 7,
+      "depth": 6,
+      "coeffs": 490
+    },
+    "01-bad-1": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 60
+    },
+    "01-norm-0": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 360
+    },
+    "01-norm-1": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 288
+    },
+    "01-outer-0": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 49
+    },
+    "01-outer-1": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 49
+    },
+    "10-bad-0": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 60
+    },
+    "10-bad-1": {
+      "nodes": 13,
+      "leaves": 7,
+      "depth": 6,
+      "coeffs": 490
+    },
+    "10-norm-0": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 288
+    },
+    "10-norm-1": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 360
+    },
+    "10-outer-0": {
+      "nodes": 9,
+      "leaves": 5,
+      "depth": 4,
+      "coeffs": 1045
+    },
+    "10-outer-1": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 247
+    },
+    "11-bad-0": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 77
+    },
+    "11-bad-1": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 77
+    },
+    "11-norm-0": {
+      "nodes": 3,
+      "leaves": 2,
+      "depth": 1,
+      "coeffs": 810
+    },
+    "11-norm-1": {
+      "nodes": 3,
+      "leaves": 2,
+      "depth": 1,
+      "coeffs": 810
+    },
+    "11-outer-0": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 49
+    },
+    "11-outer-1": {
+      "nodes": 1,
+      "leaves": 1,
+      "depth": 0,
+      "coeffs": 49
+    }
+  },
+  "scalar_totals": {
+    "nodes": 80,
+    "leaves": 52,
+    "coeffs": 6908
+  },
+  "dimension": {
+    "den": 25200,
+    "intervals": 1543,
+    "max_upper_ceiling_1e6": 38368882
+  },
+  "entropy": {
+    "den": 21500,
+    "intervals": 309,
+    "worst_interval_index": 146,
+    "information_lower_floor_1e6": 3213724
+  },
+  "negative_controls": 3
+}

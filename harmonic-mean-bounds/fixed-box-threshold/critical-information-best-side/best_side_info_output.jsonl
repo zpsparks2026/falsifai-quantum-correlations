@@ -1,0 +1,2 @@
+{"bsteps": 2, "cells": 20374, "checks": 1120699, "den": 11550, "information_floor_1e6": 3200371, "rstep": 5, "step": 30, "worst_idx": [11, 91, 1]}
+{"bsteps": 2, "cells": 20374, "checks": 1194046, "den": 11550, "information_floor_1e6": 3200371, "rstep": 5, "step": 30, "without_subset_control": {"bsteps": 1, "cells": 1332, "den": 11550, "information_floor_1e6": 3138677, "rstep": 2, "step": 10, "worst_idx": [8, 63, 0]}, "worst_idx": [11, 91, 1]}

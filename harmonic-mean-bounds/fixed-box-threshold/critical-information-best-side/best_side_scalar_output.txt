@@ -1,0 +1,9 @@
+outer-00-0 {'nodes': 1, 'leaves': 1, 'depth': 0, 'coeffs': 322}
+outer-00-1 {'nodes': 1, 'leaves': 1, 'depth': 0, 'coeffs': 322}
+outer-01-0 {'nodes': 1, 'leaves': 1, 'depth': 0, 'coeffs': 322}
+outer-01-1 {'nodes': 1, 'leaves': 1, 'depth': 0, 'coeffs': 322}
+outer-10-0 {'nodes': 1, 'leaves': 1, 'depth': 0, 'coeffs': 493}
+outer-10-1 {'nodes': 1, 'leaves': 1, 'depth': 0, 'coeffs': 493}
+outer-11-0 {'nodes': 1, 'leaves': 1, 'depth': 0, 'coeffs': 322}
+outer-11-1 {'nodes': 1, 'leaves': 1, 'depth': 0, 'coeffs': 322}
+{"checks": 2927, "negative_control": "-698395733541526333443321773780018728520953207078529585617224884427663201/12356631040000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "results": {"outer-00-0": {"coeffs": 322, "depth": 0, "leaves": 1, "nodes": 1}, "outer-00-1": {"coeffs": 322, "depth": 0, "leaves": 1, "nodes": 1}, "outer-01-0": {"coeffs": 322, "depth": 0, "leaves": 1, "nodes": 1}, "outer-01-1": {"coeffs": 322, "depth": 0, "leaves": 1, "nodes": 1}, "outer-10-0": {"coeffs": 493, "depth": 0, "leaves": 1, "nodes": 1}, "outer-10-1": {"coeffs": 493, "depth": 0, "leaves": 1, "nodes": 1}, "outer-11-0": {"coeffs": 322, "depth": 0, "leaves": 1, "nodes": 1}, "outer-11-1": {"coeffs": 322, "depth": 0, "leaves": 1, "nodes": 1}}, "totals": {"coeffs": 2918, "leaves": 8, "nodes": 8}}

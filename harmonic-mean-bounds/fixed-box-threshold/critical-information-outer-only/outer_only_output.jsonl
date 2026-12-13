@@ -1,0 +1,2 @@
+{"cells": 16969, "checks": 899472, "den": 11800, "information_floor_1e6": 3200039, "rstep": 5, "step": 50, "worst_idx": [12, 188]}
+{"cells": 16969, "checks": 970141, "den": 11800, "information_floor_1e6": 3200039, "rstep": 5, "step": 50, "without_outer_only_control": {"cells": 1332, "den": 11800, "information_floor_1e6": 3151347, "rstep": 2, "step": 10, "worst_idx": [8, 63]}, "worst_idx": [12, 188]}

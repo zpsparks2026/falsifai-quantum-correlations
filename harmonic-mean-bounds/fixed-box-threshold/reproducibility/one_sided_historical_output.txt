@@ -1,0 +1,4 @@
+n14 225 positive pivots 225 null 182 free 10 all Gram pairs 165649 pivot_sha256 e34c0e3d59e96ad923e4aab1455a4d0145fd36a9d0f56e65318566da51796d19
+n14 negative control rejected
+n15 256 null 210 free 10 all Gram pairs 217156 terms 212280 squares 11 free residuals zero
+negative numerator -20576016485494970177414680 normalized gap 514400412137374254435367/1529478810041910018840335471 negative controls 11

@@ -1,0 +1,2 @@
+smaller assignment: 225 positive pivots, 182 null columns
+pivot_sha256 e28aec5bf1234aed1bd7552d923840a59e2ece9a8e743b02f3107ee484b446b3
